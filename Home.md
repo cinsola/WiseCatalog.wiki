@@ -1,1 +1,1 @@
-WiseCatalog is a Learning project for everyone
+WiseCatalog is a Learning project for everyone who wants to learn .NET and modern javascript techs
