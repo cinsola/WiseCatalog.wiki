@@ -1,1 +1,1 @@
-Welcome to the WiseCatalog wiki!
+WiseCatalog is a Learning project for everyone
